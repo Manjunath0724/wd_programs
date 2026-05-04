@@ -1,0 +1,589 @@
+<!-- College Website with Admission Enquiry Page and Department Details -->
+<!-- Complete college website with comprehensive information -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier College - University Excellence</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #1e3c72;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #2a5298;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Section Styling */
+        section {
+            margin: 30px 0;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e3c72;
+            border-bottom: 3px solid #2a5298;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        h3 {
+            color: #2a5298;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        /* Department Cards */
+        .departments-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .department-card {
+            background-color: #e0f2ff;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #2a5298;
+        }
+
+        .department-card:hover {
+            background-color: #d0e8ff;
+        }
+
+        .department-card h4 {
+            color: #1e3c72;
+            margin: 0 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .department-card p {
+            color: #555;
+            margin: 10px 0;
+            font-size: 0.95em;
+        }
+
+        /* Features List */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .feature-item {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-left: 4px solid #2a5298;
+            border-radius: 4px;
+        }
+
+        .feature-item strong {
+            color: #1e3c72;
+        }
+
+        /* Form Styling */
+        .form-section {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 5px solid #2a5298;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #1e3c72;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #2a5298;
+            box-shadow: 0 0 5px rgba(42,82,152,0.3);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        button {
+            background-color: #2a5298;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background-color 0.3s;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #1e3c72;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table thead {
+            background-color: #2a5298;
+            color: white;
+        }
+
+        table th {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        table td {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+        }
+
+        table tbody tr:nth-child(odd) {
+            background-color: #f9f9f9;
+        }
+
+        table tbody tr:hover {
+            background-color: #e0f2ff;
+        }
+
+        /* Info Boxes */
+        .info-box {
+            background-color: #e0f2ff;
+            border-left: 4px solid #2a5298;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .departments-grid,
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>🎓 Premier College</h1>
+        <p>Pursuing Excellence in Education</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#departments">Departments</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Premier College</h2>
+            <p>
+                Premier College is a leading educational institution dedicated to nurturing young minds and 
+                fostering academic excellence. With a legacy of 25 years, we have produced thousands of successful 
+                graduates who have made significant contributions to society.
+            </p>
+            <p>
+                Our commitment is to provide quality education combined with practical training, ensuring our students 
+                are well-prepared for future challenges in their respective fields.
+            </p>
+            
+            <div class="info-box">
+                <strong>Mission:</strong> To empower students through quality education and foster innovation, 
+                critical thinking, and ethical values that contribute to societal progress.
+            </div>
+        </section>
+
+        <!-- Departments Section -->
+        <section id="departments">
+            <h2>Our Departments</h2>
+            <p>We offer comprehensive programs across multiple disciplines:</p>
+            
+            <div class="departments-grid">
+                <!-- Computer Science Department -->
+                <div class="department-card">
+                    <h4>💻 Computer Science</h4>
+                    <p><strong>Duration:</strong> 4 Years</p>
+                    <p><strong>Specializations:</strong></p>
+                    <ul style="margin: 10px 0; padding-left: 20px;">
+                        <li>Web Development</li>
+                        <li>Artificial Intelligence</li>
+                        <li>Data Science</li>
+                        <li>Cybersecurity</li>
+                    </ul>
+                </div>
+
+                <!-- Engineering Department -->
+                <div class="department-card">
+                    <h4>⚙️ Engineering</h4>
+                    <p><strong>Duration:</strong> 4 Years</p>
+                    <p><strong>Specializations:</strong></p>
+                    <ul style="margin: 10px 0; padding-left: 20px;">
+                        <li>Civil Engineering</li>
+                        <li>Mechanical Engineering</li>
+                        <li>Electrical Engineering</li>
+                        <li>Software Engineering</li>
+                    </ul>
+                </div>
+
+                <!-- Business Administration -->
+                <div class="department-card">
+                    <h4>📊 Business School</h4>
+                    <p><strong>Duration:</strong> 2-4 Years</p>
+                    <p><strong>Programs:</strong></p>
+                    <ul style="margin: 10px 0; padding-left: 20px;">
+                        <li>BBA</li>
+                        <li>MBA</li>
+                        <li>Finance</li>
+                        <li>Marketing</li>
+                    </ul>
+                </div>
+
+                <!-- Science Department -->
+                <div class="department-card">
+                    <h4>🔬 Science</h4>
+                    <p><strong>Duration:</strong> 3 Years</p>
+                    <p><strong>Specializations:</strong></p>
+                    <ul style="margin: 10px 0; padding-left: 20px;">
+                        <li>Physics</li>
+                        <li>Chemistry</li>
+                        <li>Biology</li>
+                        <li>Biotechnology</li>
+                    </ul>
+                </div>
+
+                <!-- Arts and Humanities -->
+                <div class="department-card">
+                    <h4>📚 Arts & Humanities</h4>
+                    <p><strong>Duration:</strong> 3 Years</p>
+                    <p><strong>Specializations:</strong></p>
+                    <ul style="margin: 10px 0; padding-left: 20px;">
+                        <li>Literature</li>
+                        <li>History</li>
+                        <li>Psychology</li>
+                        <li>Philosophy</li>
+                    </ul>
+                </div>
+
+                <!-- Commerce Department -->
+                <div class="department-card">
+                    <h4>💵 Commerce</h4>
+                    <p><strong>Duration:</strong> 3 Years</p>
+                    <p><strong>Specializations:</strong></p>
+                    <ul style="margin: 10px 0; padding-left: 20px;">
+                        <li>Accounting</li>
+                        <li>Economics</li>
+                        <li>Banking</li>
+                        <li>Taxation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities">
+            <h2>Campus Facilities</h2>
+            
+            <div class="features">
+                <div class="feature-item">
+                    <strong>📚 Library:</strong> State-of-the-art library with 50,000+ books and digital resources
+                </div>
+                <div class="feature-item">
+                    <strong>🔬 Laboratories:</strong> Advanced science and computer labs with modern equipment
+                </div>
+                <div class="feature-item">
+                    <strong>🏃 Sports:</strong> Complete sports facilities including gym, courts, and fields
+                </div>
+                <div class="feature-item">
+                    <strong>🏢 Hostels:</strong> Comfortable accommodation for both boys and girls
+                </div>
+                <div class="feature-item">
+                    <strong>🍽️ Cafeteria:</strong> High-quality food service with diverse menu options
+                </div>
+                <div class="feature-item">
+                    <strong>🚌 Transport:</strong> Safe and reliable transportation service
+                </div>
+                <div class="feature-item">
+                    <strong>🏥 Medical:</strong> On-campus medical center with qualified staff
+                </div>
+                <div class="feature-item">
+                    <strong>💻 Tech Zone:</strong> High-speed internet and computing facilities
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission & Enquiry Section -->
+        <section id="admissions">
+            <h2>Admission Enquiry Form</h2>
+            <p>Interested in studying with us? Fill out the form below to inquire about admission:</p>
+            
+            <form action="process-enquiry.php" method="POST" class="form-section">
+                <!-- Personal Information -->
+                <h3>Personal Information</h3>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <!-- Academic Information -->
+                <h3>Academic Information</h3>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="department">Department of Interest *</label>
+                        <select id="department" name="department" required>
+                            <option value="">-- Select Department --</option>
+                            <option value="cse">Computer Science</option>
+                            <option value="eng">Engineering</option>
+                            <option value="business">Business Administration</option>
+                            <option value="science">Science</option>
+                            <option value="arts">Arts & Humanities</option>
+                            <option value="commerce">Commerce</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="program">Program Level *</label>
+                        <select id="program" name="program" required>
+                            <option value="">-- Select Program --</option>
+                            <option value="bachelor">Bachelor</option>
+                            <option value="master">Master</option>
+                            <option value="diploma">Diploma</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="education">Previous Education Qualification *</label>
+                    <input type="text" id="education" name="education" placeholder="e.g., 12th Pass, Graduation" required>
+                </div>
+
+                <!-- Additional Information -->
+                <h3>Additional Information</h3>
+                
+                <div class="form-group">
+                    <label for="message">Message / Enquiry *</label>
+                    <textarea id="message" name="message" required placeholder="Please tell us about your interests and goals..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="terms" required>
+                        I agree to receive information about this college
+                    </label>
+                </div>
+
+                <button type="submit">Submit Enquiry</button>
+            </form>
+        </section>
+
+        <!-- Admissions Requirements -->
+        <section>
+            <h2>Admission Requirements</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Program</th>
+                        <th>Eligibility</th>
+                        <th>Entrance Exam</th>
+                        <th>Selection Process</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor Degrees</td>
+                        <td>12th Pass</td>
+                        <td>Merit-based</td>
+                        <td>Interview</td>
+                    </tr>
+                    <tr>
+                        <td>Master Degrees</td>
+                        <td>Bachelor's Degree</td>
+                        <td>Entrance Test</td>
+                        <td>Interview + Test</td>
+                    </tr>
+                    <tr>
+                        <td>Diploma Programs</td>
+                        <td>10th Pass</td>
+                        <td>None</td>
+                        <td>Merit-based</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <div class="features">
+                <div class="feature-item">
+                    <strong>📍 Address:</strong> 123 Education Lane, City Center, State 123456
+                </div>
+                <div class="feature-item">
+                    <strong>📞 Phone:</strong> +1 (555) 234-5678
+                </div>
+                <div class="feature-item">
+                    <strong>📧 Email:</strong> admissions@premiercollege.edu
+                </div>
+                <div class="feature-item">
+                    <strong>🕐 Office Hours:</strong> Monday-Friday, 9 AM - 5 PM
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Premier College. All rights reserved.</p>
+        <p>Education for Excellence and Empowerment</p>
+    </footer>
+</body>
+</html>

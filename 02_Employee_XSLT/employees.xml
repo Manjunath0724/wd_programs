@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Employee Details using XSLT -->
+<!-- This XML file contains employee information -->
+<?xml-stylesheet type="text/xsl" href="employees.xsl"?>
+<employees>
+    <employee>
+        <id>001</id>
+        <name>John Smith</name>
+        <designation>Software Engineer</designation>
+        <department>IT</department>
+        <salary>50000</salary>
+        <email>john.smith@company.com</email>
+    </employee>
+    <employee>
+        <id>002</id>
+        <name>Sarah Johnson</name>
+        <designation>Project Manager</designation>
+        <department>Management</department>
+        <salary>60000</salary>
+        <email>sarah.johnson@company.com</email>
+    </employee>
+</employees>

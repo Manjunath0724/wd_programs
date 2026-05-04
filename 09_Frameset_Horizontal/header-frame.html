@@ -1,0 +1,83 @@
+<!-- Header Frame with Image -->
+<!-- Top frame displaying header with logo and title -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Header</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 15px;
+            background-color: #0066cc;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo-image {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            border: 3px solid white;
+        }
+        .header-text h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .header-text p {
+            margin: 5px 0 0 0;
+            font-style: italic;
+        }
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .nav-links a:hover {
+            background-color: rgba(255,255,255,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="header-content">
+        <!-- Logo Section -->
+        <div class="logo-section">
+            <!-- Logo Image -->
+            <div class="logo-image">🏢</div>
+            <div class="header-text">
+                <h1>CompanyPro</h1>
+                <p>Your Business Solution</p>
+            </div>
+        </div>
+        
+        <!-- Navigation Links -->
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</body>
+</html>

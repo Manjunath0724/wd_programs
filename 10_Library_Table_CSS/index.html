@@ -1,0 +1,181 @@
+<!-- Library Details Using Table Tag with CSS -->
+<!-- A webpage displaying library information in table format with styled CSS -->
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Library Management System</title>
+<style>
+/* Beginner friendly CSS */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 20px;
+    line-height: 1.5;
+}
+.container, main, section, div {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+h1, h2, h3 {
+    color: #0055cc;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+a {
+    color: #0055cc;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<!-- Main Container -->
+<div class="container">
+<!-- Header -->
+<h1>📚 City Central Library</h1>
+<!-- Library Information -->
+<div class="library-info">
+<h3>Library Details</h3>
+<p><strong>Location:</strong> 456 Education Street, Downtown City, State 12345</p>
+<p><strong>Phone:</strong> +1 (555) 456-7890 | <strong>Email:</strong> info@citylibrary.org</p>
+<p><strong>Operating Hours:</strong> Monday - Friday: 9:00 AM - 8:00 PM | Saturday - Sunday: 10:00 AM - 6:00 PM</p>
+<p><strong>Total Collection:</strong> 50,000+ books | <strong>Members:</strong> 15,000+</p>
+</div>
+<!-- Books Available Table -->
+<h2>📖 Books in Collection</h2>
+<table>
+<thead>
+<tr>
+<th>Book ID</th>
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>Publication Year</th>
+<th>Copies</th>
+<th>Available</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<!-- Book 1 -->
+<tr>
+<td>B001</td>
+<td>The Great Gatsby</td>
+<td>F. Scott Fitzgerald</td>
+<td><span class="category-badge">Fiction</span></td>
+<td>1925</td>
+<td>5</td>
+<td>3</td>
+<td><span class="status-available">Available</span></td>
+</tr>
+<!-- Book 2 -->
+<tr>
+<td>B002</td>
+<td>To Kill a Mockingbird</td>
+<td>Harper Lee</td>
+<td><span class="category-badge">Fiction</span></td>
+<td>1960</td>
+<td>4</td>
+<td>1</td>
+<td><span class="status-issued">Issued</span></td>
+</tr>
+<!-- Book 3 -->
+
+<!-- Book 4 -->
+
+<!-- Book 5 -->
+
+<!-- Book 6 -->
+
+<!-- Book 7 -->
+
+<!-- Book 8 -->
+
+</tbody>
+</table>
+<!-- Member Information Table -->
+<h2>👥 Active Members</h2>
+<table>
+<thead>
+<tr>
+<th>Member ID</th>
+<th>Name</th>
+<th>Membership Type</th>
+<th>Join Date</th>
+<th>Books Issued</th>
+<th>Due Date</th>
+<th>Membership Status</th>
+</tr>
+</thead>
+<tbody>
+<!-- Member 1 -->
+<tr>
+<td>M001</td>
+<td>John Davis</td>
+<td>Premium</td>
+<td>2023-03-15</td>
+<td>2</td>
+<td>2024-05-20</td>
+<td><span class="status-available">Active</span></td>
+</tr>
+<!-- Member 2 -->
+<tr>
+<td>M002</td>
+<td>Sarah Johnson</td>
+<td>Standard</td>
+<td>2023-06-10</td>
+<td>1</td>
+<td>2024-05-15</td>
+<td><span class="status-available">Active</span></td>
+</tr>
+<!-- Member 3 -->
+
+<!-- Member 4 -->
+
+</tbody>
+</table>
+<!-- Library Statistics -->
+<h2>📊 Library Statistics</h2>
+<div class="section-box">
+<table>
+<tr>
+<td>Total Books in Collection:</td>
+<td>50,000+</td>
+</tr>
+<tr>
+<td>Books Available for Borrowing:</td>
+<td>45,320</td>
+</tr>
+<tr>
+<td>Books Currently Issued:</td>
+<td>4,680</td>
+</tr>
+
+
+</table>
+</div>
+<!-- Footer -->
+<div class="footer-text">
+<p>© 2024 City Central Library.</p>
+<p>Promoting Literacy and Knowledge in Our Community</p>
+</div>
+</div>
+</body>
+</html>

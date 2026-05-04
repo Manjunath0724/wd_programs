@@ -1,0 +1,166 @@
+<!-- Webpage Using Class Selectors for CSS -->
+<!-- Demonstrates CSS class selectors and their applications -->
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CSS Class Selectors Demo</title>
+<style>
+/* Beginner friendly CSS */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 20px;
+    line-height: 1.5;
+}
+.container, main, section, div {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+h1, h2, h3 {
+    color: #0055cc;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+a {
+    color: #0055cc;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<!-- Header -->
+<div class="header">
+<h1>🎨 CSS Class Selectors Demo</h1>
+<p>Complete Guide to Using Classes for Styling Web Pages</p>
+</div>
+<!-- Main Container -->
+<div class="container">
+<!-- Content Section 1 -->
+<div class="content">
+<h2 class="heading-primary">What are CSS Class Selectors?</h2>
+<p class="text-justify">
+                CSS class selectors are used to select and style specific HTML elements based on the class attribute.</p>
+<div class="info-box">
+<strong>Info:</strong> Classes are defined using a period (.) followed by the class name in CSS, 
+                and applied using the <code>class</code> attribute in HTML.
+            </div>
+</div>
+<!-- Different Box Types -->
+<div class="grid-2">
+<div>
+<div class="success-box">
+<strong>✓ Success!</strong> This demonstrates the success-box class with green styling.
+                </div>
+</div>
+<div>
+<div class="warning-box">
+<strong>⚠ Warning!</strong> This demonstrates the warning-box class with yellow styling.
+                </div>
+</div>
+<div>
+<div class="info-box">
+<strong>ℹ Info:</strong> This demonstrates the info-box class with blue styling.
+                </div>
+</div>
+<div>
+<div class="error-box">
+<strong>✕ Error!</strong> This demonstrates the error-box class with red styling.
+                </div>
+</div>
+</div>
+<!-- Button Examples -->
+<div class="content">
+<h2 class="heading-secondary">Button Classes</h2>
+<p>Here are different button styles using class selectors:</p>
+<div class="text-center">
+<button class="button button-primary">Primary Button</button>
+<button class="button button-secondary">Secondary Button</button>
+<button class="button button-success">Success Button</button>
+<button class="button button-danger">Danger Button</button>
+</div>
+</div>
+<!-- Text Utility Classes -->
+<div class="content">
+<h2 class="heading-secondary">Text Utility Classes</h2>
+<p class="text-center">👆 This text is centered using the <span class="highlight">text-center</span> class</p>
+<p class="text-justify">👈 This text is justified using the <span class="highlight">text-justify</span> class. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<p class="text-muted">This text is muted (gray color) using the text-muted class</p>
+<p class="text-bold">This text is bold using the text-bold class</p>
+<p>This text contains <span class="text-success">success color</span>, <span class="text-danger">danger color</span>, and <span class="text-info">info color</span> using utility classes</p>
+</div>
+<!-- Card Examples -->
+<div class="grid-2">
+<div class="card">
+<div class="card-header">Card Title 1</div>
+<p>This is content inside a card component with a styled header.</p>
+<div class="card-footer">Card Footer</div>
+</div>
+<div class="card">
+<div class="card-header">Card Title 2</div>
+<p>Another example of a card.</p>
+<div class="card-footer">Card Footer</div>
+</div>
+</div>
+<!-- Badge Examples -->
+<div class="content">
+<h2 class="heading-secondary">Badge Classes</h2>
+<p>
+<span class="badge">Default Badge</span>
+<span class="badge badge-success">Success Badge</span>
+<span class="badge badge-danger">Danger Badge</span>
+</p>
+</div>
+<!-- List Examples -->
+<div class="content">
+<h2 class="heading-secondary">List Classes</h2>
+<h3>Unstyled List:</h3>
+<ul class="list-unstyled">
+<li>✓ Item 1</li>
+<li>✓ Item 2</li>
+
+
+</ul>
+<h3>Inline List:</h3>
+<ul class="list-inline">
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+
+
+</ul>
+</div>
+<!-- Summary -->
+<div class="content">
+<h2 class="heading-secondary">Benefits of Using Classes</h2>
+<ul>
+<li><span class="text-bold">Reusability:</span> Apply the same style to multiple elements</li>
+<li><span class="text-bold">Readability:</span> Class names make HTML more meaningful and easier to understand</li>
+
+
+
+</ul>
+</div>
+</div>
+<!-- Footer -->
+<div class="footer">
+<p>© 2024 CSS Class Selectors Demo.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!-- Webpage Using Different Text Formatting Tags -->
+<!-- This page demonstrates various HTML text formatting elements -->
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Text Formatting Examples</title>
+<style>
+/* Beginner friendly CSS */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 20px;
+    line-height: 1.5;
+}
+.container, main, section, div {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+h1, h2, h3 {
+    color: #0055cc;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+a {
+    color: #0055cc;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<!-- Main Heading -->
+<h1>HTML Text Formatting Tags Guide</h1>
+<!-- Bold and Strong Section -->
+<div class="section">
+<h2>Bold and Strong Tags</h2>
+<p>
+            The <code>&lt;b&gt;</code> tag displays text in <b>bold</b> style.
+        </p>
+<p>
+            The <code>&lt;strong&gt;</code> tag also displays text in <strong>bold</strong> and indicates important text.
+        </p>
+<div class="example">
+            Example: This is <b>bold text</b> and this is <strong>strong text</strong>.
+        </div>
+</div>
+<!-- Italic and Emphasis Section -->
+<div class="section">
+<h2>Italic and Emphasis Tags</h2>
+<p>
+            The <code>&lt;i&gt;</code> tag displays text in <i>italic</i> style.
+        </p>
+<p>
+            The <code>&lt;em&gt;</code> tag also displays text in <em>italic</em> and emphasizes text.
+        </p>
+<div class="example">
+            Example: This is <i>italic text</i> and this is <em>emphasized text</em>.
+        </div>
+</div>
+<!-- Underline Section -->
+<div class="section">
+<h2>Underline Tag</h2>
+<p>
+            The <code>&lt;u&gt;</code> tag is used to <u>underline</u> text.
+        </p>
+<div class="example">
+            Example: This text is <u>underlined</u> for emphasis.
+        </div>
+</div>
+<!-- Strikethrough Section -->
+<div class="section">
+<h2>Strikethrough (Deleted) Text</h2>
+<p>
+            The <code>&lt;del&gt;</code> tag shows <del>deleted text</del> with a line through it.
+        </p>
+<div class="example">
+            Example: Price is <del>$50</del> now <strong>$30</strong> only!
+        </div>
+</div>
+<!-- Inserted Text Section -->
+<div class="section">
+<h2>Inserted Text</h2>
+<p>
+            The <code>&lt;ins&gt;</code> tag shows <ins>inserted text</ins> with an underline.
+        </p>
+<div class="example">
+            Example: The deadline was <del>May 15</del> <ins>May 20</ins>.
+        </div>
+</div>
+<!-- Subscript and Superscript Section -->
+<div class="section">
+<h2>Subscript and Superscript</h2>
+<p>
+            Use <code>&lt;sub&gt;</code> for subscript: H<sub>2</sub>O is water.
+        </p>
+<p>
+            Use <code>&lt;sup&gt;</code> for superscript: E=mc<sup>2</sup> is Einstein's equation.
+        </p>
+<div class="example">
+            Subscript Example: CO<sub>2</sub> is carbon dioxide.<br/>
+            Superscript Example: 2<sup>3</sup> = 8
+        </div>
+</div>
+<!-- Keyboard and Code Section -->
+<div class="section">
+<h2>Code and Keyboard Tags</h2>
+<p>
+            Use <code>&lt;kbd&gt;</code> to show keyboard input: Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy.
+        </p>
+<p>
+            Use <code>&lt;code&gt;</code> for code: <code>function hello() { }</code>
+</p>
+<div class="example">
+            Keyboard: Press <kbd>Enter</kbd> to continue.<br/>
+            Code: <code>var x = 10;</code>
+</div>
+</div>
+<!-- Variable and Sample Output -->
+<div class="section">
+<h2>Variable and Sample Output</h2>
+<p>
+            Use <code>&lt;var&gt;</code> for variables: The variable <var>age</var> stores the user's age.
+        </p>
+<p>
+            Use <code>&lt;samp&gt;</code> for sample output: <samp>Welcome to the program!</samp>
+</p>
+<div class="example">
+            Variable: <var>x</var> = 5<br/>
+            Output: <samp>Result: 25</samp>
+</div>
+</div>
+<!-- Small Text Section -->
+<div class="section">
+<h2>Small Text</h2>
+<p>
+            Use <code>&lt;small&gt;</code> for small text: <small>This is smaller text.</small>
+</p>
+<div class="example">
+            Regular text. <small>This is smaller text - good for disclaimers.</small>
+</div>
+</div>
+<!-- Mark/Highlighted Text -->
+<div class="section">
+<h2>Marked/Highlighted Text</h2>
+<p>
+            Use <code>&lt;mark&gt;</code> to highlight important text: This is <mark>highlighted content</mark>.
+        </p>
+<div class="example">
+            Important: <mark>Please note this carefully!</mark>
+</div>
+</div>
+<!-- Combined Example -->
+<div class="section">
+<h2>Combined Formatting Example</h2>
+<div class="example">
+<p>
+<strong>Important Notice:</strong> The formula is <code>E=mc<sup>2</sup></code>, 
+                which shows energy equals <var>mass</var> times the <var>speed of light</var> squared.
+                <mark>This formula revolutionized physics!</mark>
+</p>
+<p>
+<small>Discovered by <em>Albert Einstein</em> in 1905</small>
+</p>
+</div>
+</div>
+</body>
+</html>

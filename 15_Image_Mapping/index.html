@@ -1,0 +1,150 @@
+<!-- Webpage Using Image Mapping with Hyperlinks -->
+<!-- Demonstrates the <map> and <area> tags for clickable regions -->
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Image Mapping with Hyperlinks</title>
+<style>
+/* Beginner friendly CSS */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 20px;
+    line-height: 1.5;
+}
+.container, main, section, div {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+h1, h2, h3 {
+    color: #0055cc;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+a {
+    color: #0055cc;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🗺️ Image Mapping with Hyperlinks</h1>
+<div class="info-section">
+<p>
+<strong>Image mapping</strong> allows you to create clickable regions on an image. 
+                Different areas (hotspots) of the image can link to different URLs. 
+                This is done using the &lt;map&gt; and &lt;area&gt; tags combined with the &lt;img&gt; tag.
+            </p>
+</div>
+<!-- Main Image Map Section -->
+<div class="map-container">
+<h2>👇 Click on an area below to navigate:</h2>
+<!-- Image with Map -->
+<svg height="400" width="600">
+<!-- Background shapes representing different regions -->
+<rect fill="url(#grad1)" height="400" width="600"></rect>
+<defs>
+<lineargradient id="grad1" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%"></stop>
+<stop offset="100%"></stop>
+</lineargradient>
+</defs>
+<!-- Section 1: Development (Top Left) -->
+<rect fill="#667eea" height="180" opacity="0.3" stroke="#667eea" stroke-width="2" width="280" x="20" y="20"></rect>
+<text fill="#333" font-size="20" font-weight="bold" text-anchor="middle" x="160" y="120">💻 Development</text>
+<!-- Section 2: Design (Top Right) -->
+<rect fill="#764ba2" height="180" opacity="0.3" stroke="#764ba2" stroke-width="2" width="280" x="300" y="20"></rect>
+<text fill="#333" font-size="20" font-weight="bold" text-anchor="middle" x="440" y="120">🎨 Design</text>
+<!-- Section 3: Marketing (Bottom Left) -->
+<rect fill="#f093fb" height="180" opacity="0.3" stroke="#f093fb" stroke-width="2" width="280" x="20" y="200"></rect>
+<text fill="#333" font-size="20" font-weight="bold" text-anchor="middle" x="160" y="295">📊 Marketing</text>
+<!-- Section 4: HelpSupport (Bottom Right) -->
+<rect fill="#4facfe" height="180" opacity="0.3" stroke="#4facfe" stroke-width="2" width="280" x="300" y="200"></rect>
+<text fill="#333" font-size="20" font-weight="bold" text-anchor="middle" x="440" y="295">📞 Support</text>
+</svg>
+<!-- Image Map Regions -->
+<img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" usemap="#imagemap"/>
+<map name="imagemap">
+<!-- Development Area (Top Left) -->
+<area alt="Development" coords="0,0,300,200" href="development.html" shape="rect" title="Click for Development"/>
+<!-- Design Area (Top Right) -->
+<area alt="Design" coords="300,0,600,200" href="design.html" shape="rect" title="Click for Design"/>
+<!-- Marketing Area (Bottom Left) -->
+<area alt="Marketing" coords="0,200,300,400" href="marketing.html" shape="rect" title="Click for Marketing"/>
+<!-- Support Area (Bottom Right) -->
+<area alt="Support" coords="300,200,600,400" href="support.html" shape="rect" title="Click for Support"/>
+</map>
+</div>
+<!-- Instructions Section -->
+<div class="instructions">
+<h3>📋 How Image Mapping Works:</h3>
+<ol>
+<li><strong>Create an Image:</strong> Use the &lt;img&gt; tag with a <code>usemap</code> attribute</li>
+<li><strong>Define a Map:</strong> Create a &lt;map&gt; element with a <code>name</code> attribute</li>
+
+
+
+</ol>
+</div>
+<!-- Hotspot List -->
+<h2>🎯 Available Hotspots:</h2>
+<ul class="hotspot-list">
+<li>
+<strong>💻 Development</strong> - Top Left Area<br/>
+<small>Learn about web and software development technologies and practices.</small><br/>
+<a href="development.html">→ Click here or click on top-left area of the map</a>
+</li>
+<li>
+<strong>🎨 Design</strong> - Top Right Area<br/>
+<small>Explore UI/UX design principles and creative techniques.</small><br/>
+<a href="design.html">→ Click here or click on top-right area of the map</a>
+</li>
+
+
+</ul>
+<!-- Code Example -->
+<div>
+<h3>💾 HTML Code Example:</h3>
+<pre>
+&lt;img src="image.jpg" usemap="#mymap" alt="Clickable Map"&gt;
+
+&lt;map name="mymap"&gt;
+    &lt;area shape="rect" coords="0,0,300,200" href="page1.html" alt="Area 1"&gt;
+    &lt;area shape="rect" coords="300,0,600,200" href="page2.html" alt="Area 2"&gt;
+    &lt;area shape="circle" coords="300,300,100" href="page3.html" alt="Area 3"&gt;
+    &lt;area shape="poly" coords="0,200,100,300,0,400" href="page4.html" alt="Area 4"&gt;
+&lt;/map&gt;
+            </pre>
+</div>
+<!-- Shape Types -->
+<div>
+<h3>📐 Available Shape Types:</h3>
+<ul>
+<li><strong>rect:</strong> Rectangle - Define as "x1,y1,x2,y2"</li>
+<li><strong>circle:</strong> Circle - Define as "centerX,centerY,radius"</li>
+
+
+</ul>
+</div>
+</div>
+</body>
+</html>
